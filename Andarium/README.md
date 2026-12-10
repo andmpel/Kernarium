@@ -50,7 +50,8 @@ that passes it through, and while a Picture in Picture window shows it
 ([Background](#runtime)). It runs one scene
 and one guest per process, and needs the increased memory limit entitlement,
 which also gives it the large address space; extended virtual addressing is
-optional (`Config/Andarium.entitlements` requests both). The model
+optional (`Config/Andarium.entitlements` requests the increased memory limit).
+The model
 and the runtime belong to the process (`AndariumProcess`), so a scene that
 connects again shows the same ones.
 
