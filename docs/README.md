@@ -33,6 +33,7 @@ investigation date.
 | Android guest storage on the host: layout file, partition tables, data disk, exactly two disks | [`../darwin/device/block/README.md`](../darwin/device/block/README.md) |
 | Kernarium iOS application | [`../Kernarium/README.md`](../Kernarium/README.md) |
 | Andarium iOS application (Android) | [`../Andarium/README.md`](../Andarium/README.md) |
+| Experimental Play Store setup for Andarium | [`play-store-setup.md`](play-store-setup.md) |
 | Source both iOS applications share: the runtime loader, display and input, shader caches | [`../GuestHost/README.md`](../GuestHost/README.md) |
 | arm64 gadget engine internals | [`../darwin/cpu/arm64/gadgets/README.md`](../darwin/cpu/arm64/gadgets/README.md) |
 | arm64 JIT engine internals | [`../darwin/cpu/arm64/jit/README.md`](../darwin/cpu/arm64/jit/README.md) |
